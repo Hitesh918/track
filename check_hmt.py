@@ -4,8 +4,8 @@ import requests
 from playwright.sync_api import sync_playwright
 
 URL = "https://www.hmtwatches.in/mens"
-BOT_TOKEN = os.environ["TELEGRAM_BOT_TOKEN"]
-CHAT_ID = os.environ["TELEGRAM_CHAT_ID"]
+BOT_TOKEN = os.environ["TELEGRAM_BOT_TOKEN"].strip()
+CHAT_ID = os.environ["TELEGRAM_CHAT_ID"].strip()
 
 UNAVAILABLE_KEYWORDS = ("coming soon", "out of stock", "sold out", "notify me")
 
